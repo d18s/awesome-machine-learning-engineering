@@ -129,5 +129,6 @@ A curated list of articles, papers and tools for managing the building and deplo
 ## Related awesome lists
 
 * [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
+* [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
 * [awesome-etl](https://github.com/pawl/awesome-etl)
 * [awesome-pipeline](https://github.com/pditommaso/awesome-pipeline)
